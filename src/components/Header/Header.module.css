@@ -1,0 +1,52 @@
+/* src/components/Header/Header.module.css */
+.header {
+  background-color: #282c34;
+  color: white;
+  padding: 15px 0;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 20px;
+}
+
+.logo {
+  font-size: 1.8em;
+  font-weight: bold;
+  color: #61dafb;
+}
+
+.nav a {
+  color: white;
+  margin-left: 20px;
+  font-size: 1.1em;
+  transition: color 0.3s ease;
+}
+
+.nav a:hover {
+  color: #61dafb;
+}
+
+.cartIcon {
+  font-size: 1.2em;
+}
+
+.logoutButton {
+  background: none;
+  border: none;
+  color: white;
+  font-size: 1.1em;
+  cursor: pointer;
+  margin-left: 20px;
+  padding: 0;
+  transition: color 0.3s ease;
+}
+
+.logoutButton:hover {
+  color: #61dafb;
+}

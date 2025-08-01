@@ -1,0 +1,140 @@
+.home {
+  padding: 0; /* Remove padding here, main handles it */
+}
+
+.hero {
+  background: linear-gradient(135deg, #6a11cb 0%, #2575fc 100%);
+  color: white;
+  text-align: center;
+  padding: 80px 20px;
+  border-radius: 12px;
+  margin-bottom: 40px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+.hero h1 {
+  font-size: 3.5em; /* Larger headline */
+  margin-bottom: 20px;
+  font-weight: 700;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+.hero p {
+  font-size: 1.5em; /* Larger tagline */
+  margin-bottom: 40px;
+  font-weight: 300;
+}
+
+.shopNowButton {
+  display: inline-block;
+  background-color: #61dafb; /* React blue */
+  color: #282c34;
+  padding: 15px 35px;
+  border-radius: 50px; /* Pill shape */
+  font-size: 1.2em;
+  font-weight: bold;
+  text-transform: uppercase;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+.shopNowButton:hover {
+  background-color: #4dcfff;
+  transform: translateY(-3px);
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.3);
+}
+
+.featuredProducts, .categories {
+  margin-bottom: 40px;
+}
+
+.featuredProducts h2, .categories h2 {
+  font-size: 2.5em;
+  color: #333;
+  text-align: center;
+  margin-bottom: 30px;
+  position: relative;
+}
+
+.featuredProducts h2::after, .categories h2::after {
+  content: '';
+  display: block;
+  width: 60px;
+  height: 4px;
+  background-color: #007bff;
+  margin: 15px auto 0;
+  border-radius: 2px;
+}
+
+.productList {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); /* Responsive grid */
+  gap: 30px; /* Space between cards */
+  justify-content: center;
+}
+
+.categoryGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+}
+
+.categoryCard {
+  background-color: white;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  overflow: hidden;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.categoryCard:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.12);
+}
+
+.categoryCard img {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+}
+
+.categoryCard h3 {
+  padding: 15px;
+  text-align: center;
+  font-size: 1.3em;
+  color: #333;
+}
+
+/* Media queries for smaller screens */
+@media (max-width: 768px) {
+  .hero h1 {
+    font-size: 2.5em;
+  }
+
+  .hero p {
+    font-size: 1.2em;
+  }
+
+  .featuredProducts h2, .categories h2 {
+    font-size: 2em;
+  }
+}
+
+@media (max-width: 480px) {
+  .hero {
+    padding: 50px 15px;
+  }
+
+  .hero h1 {
+    font-size: 2em;
+  }
+
+  .hero p {
+    font-size: 1em;
+  }
+
+  .shopNowButton {
+    padding: 12px 25px;
+    font-size: 1em;
+  }
+}

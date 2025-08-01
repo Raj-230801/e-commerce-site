@@ -1,0 +1,56 @@
+.shop {
+  padding: 20px;
+}
+
+.shop h1 {
+  text-align: center;
+  font-size: 2.8em;
+  color: #333;
+  margin-bottom: 40px;
+  position: relative;
+}
+
+.shop h1::after {
+  content: '';
+  display: block;
+  width: 80px;
+  height: 4px;
+  background-color: #007bff;
+  margin: 15px auto 0;
+  border-radius: 2px;
+}
+
+.loading, .error {
+  text-align: center;
+  padding: 50px;
+  font-size: 1.2em;
+  color: #555;
+  background-color: white;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  margin: 20px auto;
+  max-width: 600px;
+}
+
+.error {
+  color: #dc3545;
+}
+
+.productList {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); /* Larger min-width for cards */
+  gap: 30px;
+  justify-content: center;
+}
+
+@media (max-width: 768px) {
+  .shop h1 {
+    font-size: 2.2em;
+  }
+}
+
+@media (max-width: 480px) {
+  .shop h1 {
+    font-size: 1.8em;
+  }
+}
